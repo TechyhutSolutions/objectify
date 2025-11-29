@@ -1,0 +1,7 @@
+{
+  "name": "ObjecTify",
+  "description": "Real-time object and action recognition using Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
